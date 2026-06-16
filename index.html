@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Koushik N | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">KN</div>
+
+        <button id="theme-toggle">
+            🌙
+        </button>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="tag">
+            Software Developer
+        </span>
+
+        <h1>Koushik N</h1>
+
+        <p>
+            Passionate developer focused on building modern web
+            applications, AI-powered solutions, and user-friendly
+            digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects" class="btn">
+                View Projects
+            </a>
+
+            <a href="#contact" class="btn-outline">
+                Contact Me
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<main class="container">
+
+    <section class="card">
+        <h2>About Me</h2>
+
+        <p>
+            I am a Computer Science student passionate about
+            Artificial Intelligence, Web Development,
+            Software Engineering, and solving real-world problems
+            through technology.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Skills</h2>
+
+        <div class="skill-container">
+
+            <span class="skill">HTML5</span>
+            <span class="skill">CSS3</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">Java</span>
+            <span class="skill">Python</span>
+            <span class="skill">Machine Learning</span>
+            <span class="skill">AI</span>
+            <span class="skill">GitHub</span>
+
+        </div>
+
+    </section>
+
+   <section class="projects card" id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="project-card">
+            <h3>WeRide</h3>
+            <p>
+                An intelligent autonomous driving platform designed for
+                next-generation self-driving vehicles. The application
+                focuses on route optimization, real-time obstacle detection,
+                smart navigation, and enhanced passenger safety using AI
+                and sensor-driven technologies.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>CyberVerse (Unreal Engine Project)</h3>
+            <p>
+                A futuristic 3D immersive environment developed using
+                Unreal Engine. The project demonstrates advanced lighting,
+                realistic physics, cinematic camera movements, and
+                interactive gameplay elements, showcasing modern game
+                development and virtual simulation techniques.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Farmer Query Assistant</h3>
+            <p>
+                An AI-powered multilingual agricultural assistant that
+                helps farmers by answering queries through voice, text,
+                and image inputs. The system provides crop guidance,
+                disease identification, and farming recommendations in
+                multiple languages.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Textify</h3>
+            <p>
+                An AI-driven application that converts handwritten notes
+                and voice recordings into editable digital text. The
+                platform improves productivity by simplifying document
+                digitization and content management.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Pic2Link</h3>
+            <p>
+                A smart utility application that transforms images into
+                shareable links and generates QR codes instantly. Users
+                can upload photos, create secure links, and share content
+                efficiently across multiple platforms.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+    <section class="card contact" id="contact">
+
+        <h2>Contact</h2>
+
+        <p>
+            📧 9c07koushik.n@gmail.com
+        </p>
+
+        <form>
+
+            <input
+            type="text"
+            placeholder="Your Name">
+
+            <input
+            type="email"
+            placeholder="Your Email">
+
+            <textarea
+            rows="5"
+            placeholder="Your Message"></textarea>
+
+            <button>
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        © 2026 Koushik N. All Rights Reserved.
+    </p>
+</footer>
+
+<script>
+
+const toggleBtn =
+document.getElementById("theme-toggle");
+
+toggleBtn.addEventListener("click",()=>{
+
+document.body.classList.toggle("dark");
+
+if(document.body.classList.contains("dark"))
+{
+toggleBtn.textContent="☀️";
+}
+else
+{
+toggleBtn.textContent="🌙";
+}
+
+});
+
+</script>
+
+</body>
+</html>
